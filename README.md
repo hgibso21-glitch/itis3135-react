@@ -2,6 +2,8 @@
 
 A React and Vite recreation of the Home, Introduction, Contract, and About pages from the ITIS 3135 course site.
 
+Live site: https://hgibso21-glitch.github.io/itis3135-react/
+
 ## Run locally
 
 ```sh
