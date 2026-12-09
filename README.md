@@ -20,4 +20,4 @@ npm run build
 npm run preview
 ```
 
-GitHub Actions builds and publishes the site to GitHub Pages whenever `main` is updated.
+For the first deployment, set the repository's Pages source to GitHub Actions in Settings > Pages. After that, GitHub Actions builds and publishes the site whenever `main` is updated.
